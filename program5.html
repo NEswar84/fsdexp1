@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            three types of funtions</title>
+    </head>
+    <body>
+        <h2> javascript function types</h2>
+        <button onclick="green()">call function declaration</button>
+        <button onclick="saygoodbye()"> call function expression</button>
+        <button onclick="showthanks()">call arrow function</button>
+        <p id="output"></p>
+        <script>
+            function greet()
+            {
+                document.getElementById('output').textContent="hello from function declaration!";
+            }
+            const saygoodbye=function()
+            {
+                document.getElementById("output").textContent="goodbye from function expression!";
+            };
+            const showthsnks=()=>
+            {
+                document.getElementById("output").textContent="thanks from arrow function!";
+            };
+        </script>
+    </body>
+</html>
